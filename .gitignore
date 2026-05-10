@@ -1,0 +1,25 @@
+.DS_Store
+.idea/
+.vscode/
+
+# Obsidian local state. Keep shareable settings, ignore personal workspace history.
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/workspaces.json
+**/.obsidian/cache/
+**/.obsidian/plugins/*/data.json
+
+# Local Obsidian trash and temporary exports.
+**/.trash/
+**/*.tmp
+**/*.bak
+
+# Avoid accidentally publishing large or private assets.
+**/90 Assets/**/*.zip
+**/90 Assets/**/*.pdf
+**/90 Assets/**/*.png
+**/90 Assets/**/*.jpg
+**/90 Assets/**/*.jpeg
+**/90 Assets/**/*.gif
+**/90 Assets/**/*.mp4
+**/90 Assets/**/*.mov

@@ -1,0 +1,8 @@
+filters:
+  and:
+    - file.inFolder(this.file.folder)
+    - file.path != this.file.path
+    - file.ext != "base"
+views:
+  - type: table
+    name: Index
